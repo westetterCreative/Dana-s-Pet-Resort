@@ -1,0 +1,39 @@
+{
+  "businessName": "Dana's Pet Resort",
+  "businessCategory": "Pet boarding service",
+  "location": "Cape Girardeau, MO",
+  "likelyCustomerType": "Dog owners who want predictable appointments and gentle handling",
+  "servicesOffered": [
+    "Full Groom",
+    "Bath & Brush",
+    "Nail Care",
+    "Puppy Intro",
+    "De-Shedding",
+    "Add-Ons"
+  ],
+  "trustSignalsNeeded": [
+    "Vaccination policy",
+    "Salon cleanliness",
+    "Stylist experience",
+    "Transparent pricing"
+  ],
+  "recommendedTone": "Playful, caring, and reassuring",
+  "colorPalette": {
+    "primary": "#c2185b",
+    "primaryDark": "#880e4f",
+    "primaryLight": "#f48fb1",
+    "accent": "#ff8f00",
+    "surfaceAlt": "#fff5f8"
+  },
+  "typographyDirection": "Rounded friendly sans for a soft, approachable feel",
+  "fontHeading": "'Nunito', system-ui, sans-serif",
+  "fontBody": "'Quicksand', system-ui, sans-serif",
+  "googleFontsQuery": "Nunito:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700",
+  "layoutStyle": "Warm gradients, rounded UI, cheerful iconography",
+  "ctaStrategy": "Primary: book appointment. Secondary: call for same-week openings.",
+  "presetId": "dog_grooming",
+  "designMood": "Warm, friendly, playful",
+  "seoTitle": "Dana's Pet Resort | Pet boarding service in Cape Girardeau, MO",
+  "metaDescription": "Local dog grooming: full grooms, baths, nail trims, and puppy introductions. Gentle handling and experienced stylists.",
+  "openGraphDescription": "Dana's Pet Resort — Gentle Grooming. Happy Dogs.. Patient, skilled grooming for pups who need a calm hand—full grooms, baths, and tidy-ups with safety and comfort first."
+}
